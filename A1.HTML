@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1> Function In JS </h1>
+    <button onclick="myFunction(10)"> ADD </button>
+    <p id="result"></p>
+    <script>
+        function myFunction(num,y){
+            if(y===undefined){
+                y=20;
+            }
+            document.getElementById("result").innerHTML = num+y
+        }
+    </script>
+</body>
+</html>
